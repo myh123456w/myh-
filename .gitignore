@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+campus_order.db
+campus_order.db-*
+static/uploads/1_*.png
+build/
+dist/
+*.spec
+分发版/
+*.zip
+*.log
