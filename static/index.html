@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+<title>校园线上点餐服务平台</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <div class="login-card">
+    <div class="brand-big"><span class="logo">🍚</span>
+      <div>
+        <h1>校园线上点餐服务平台</h1>
+        <p>食堂档口 · 在线点餐 · 宿舍配送 · 后勤监管</p>
+      </div>
+    </div>
+    <div class="tabs-line" id="loginTabs">
+      <button class="tab active" data-mode="login">登录</button>
+      <button class="tab" data-mode="reg">学生注册</button>
+    </div>
+    <form id="loginForm" class="stack">
+      <label>账号<input name="username" placeholder="请输入账号" autocomplete="username" required></label>
+      <label>密码<input name="password" type="password" placeholder="请输入密码" autocomplete="current-password" required></label>
+      <button class="btn primary block" type="submit">登录</button>
+    </form>
+    <form id="regForm" class="stack hidden">
+      <label>账号<input name="username" placeholder="至少 3 位" required></label>
+      <label>密码<input name="password" type="password" placeholder="至少 6 位" required></label>
+      <label>姓名<input name="name" placeholder="真实姓名"></label>
+      <label>学号<input name="student_no" placeholder="学号"></label>
+      <label>宿舍楼栋<input name="dorm" placeholder="如 6号楼"></label>
+      <button class="btn primary block" type="submit">注册并登录</button>
+    </form>
+    <div class="demo">
+      <div class="demo-title">演示账号（密码均为 123456），点击直接填入</div>
+      <div class="demo-list">
+        <button data-u="student">学生 李同学</button>
+        <button data-u="shop1">商家 川味小炒</button>
+        <button data-u="courier">配送 陈师傅</button>
+        <button data-u="reviewer">审核 后勤张老师</button>
+        <button data-u="admin">管理员</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="shell" class="shell hidden">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">🍚</span><span class="brand-txt">校园点餐</span></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <div class="crumb" id="crumb">点餐</div>
+      <div class="top-right">
+        <button class="icon-btn" id="bell" title="消息中心">🔔<i id="badge" class="badge hidden">0</i></button>
+        <button class="icon-btn" id="cartBtn" title="购物车">🛒</button>
+        <div class="user-chip" id="userChip"></div>
+        <button class="icon-btn" id="logout" title="退出登录">⏏</button>
+      </div>
+    </header>
+    <main id="app" class="content"></main>
+  </div>
+  <nav class="mobile-nav" id="mobileNav"></nav>
+</div>
+
+<div id="modalRoot"></div>
+<div id="toast" class="toast hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
